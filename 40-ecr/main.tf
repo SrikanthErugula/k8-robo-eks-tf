@@ -5,7 +5,7 @@ resource "aws_ecr_repository" "catalogue" {
   image_scanning_configuration {
     scan_on_push = false
   }
-  force_delete = true
+  force_delete = true  # if already exist 
 }
 
 resource "aws_ecr_repository" "user" {
